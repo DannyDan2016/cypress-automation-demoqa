@@ -3,7 +3,7 @@
 [![E2E](https://github.com/DannyDan2016/cypress-automation-demoqa/actions/workflows/e2e.yml/badge.svg)](https://github.com/DannyDan2016/cypress-automation-demoqa/actions/workflows/e2e.yml)
 [![Reporte](https://img.shields.io/badge/reporte-GitHub%20Pages-2ea44f)](https://dannydan2016.github.io/cypress-automation-demoqa/)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-![Cypress](https://img.shields.io/badge/Cypress-16.1.1-69D3A7?logo=cypress)
+![Cypress](https://img.shields.io/badge/Cypress-16.5.0-69D3A7?logo=cypress)
 ![Node](https://img.shields.io/badge/Node-24-339933?logo=node.js)
 
 Suite de pruebas de [DemoQA](https://demoqa.com) con **BDD ejecutable en español**, **Page Object Model estricto**, **datos y valores esperados en YAML por ambiente**, pruebas de **API con validación de contratos** y ejecución **reproducible en Docker y en GitHub Actions**.
@@ -28,11 +28,11 @@ Es una **muestra curada**: los escenarios se eligieron por la técnica que demue
 
 ## Stack
 
-- Cypress 16.1.1 (Chrome) sobre Node 24
+- Cypress 16.5.0 (Chrome) sobre Node 24
 - Cucumber: `@badeball/cypress-cucumber-preprocessor` 28 + `@bahmutov/cypress-esbuild-preprocessor` + esbuild
 - `js-yaml` (datos de prueba), `ajv` (contratos de API), `dotenv` (configuración local)
 - ESLint 10 + `eslint-plugin-cypress`, Prettier
-- Docker (`cypress/included:16.1.1`) y GitHub Actions (artefactos y GitHub Pages)
+- Docker (`cypress/included:16.5.0`) y GitHub Actions (artefactos y GitHub Pages)
 
 ## Arquitectura
 
